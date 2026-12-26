@@ -1,0 +1,7 @@
+{
+  "accuracy": 0.9481,
+  "macro_f1": 0.943,
+  "parameters": 289642,
+  "training_images": 16000,
+  "test_images": 26032
+}
