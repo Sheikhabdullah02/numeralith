@@ -1,4 +1,4 @@
-# Numeralith
+# Numeralith: house number recognition with a CNN
 
 Reads single digits cut from street photos of house numbers. A small network trained from scratch gets **94.8%** of 26,032 test photos right.
 
