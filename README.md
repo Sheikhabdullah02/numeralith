@@ -28,6 +28,14 @@ python train.py --model cnn
 
 Use `--model mobilenet` for the pretrained model. The data downloads the first time. A graphics card helps but isn't needed.
 
+## Test it
+
+```bash
+python -m unittest
+```
+
+The tests need no download and no training.
+
 ## Limits
 
 - The network was trained once, so differences of a point or so could be chance.
